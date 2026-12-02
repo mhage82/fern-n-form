@@ -118,14 +118,15 @@ footer .footer-brand img{display:block;width:100%;height:auto}
 
 /* Keep the balanced cover centered and reduce surrounding empty space. */
 .hero.cover-hero{min-height:0;gap:8px}
-.cover-artwork{width:min(83%,913px)}
-@media(max-width:680px){.cover-artwork{width:min(83%,365px)}}
+.cover-artwork{width:min(66.4%,730px)}
+@media(max-width:680px){.cover-artwork{width:min(66.4%,292px)}}
 
 /* Keep the introduction compact while giving its heading room on desktop. */
 .hero.cover-hero{gap:2px}
 .cover-copy{width:min(100%,720px);max-width:720px}
-.cover-introduction{max-width:520px;margin-inline:auto}
-.cover-studio-title{margin-bottom:12px}
-.cover-introduction p{margin-bottom:12px}
+.cover-introduction{max-width:720px;margin-inline:auto}
+.cover-studio-title{margin-bottom:8px}
+.cover-introduction p{margin-bottom:10px}
 .cover-actions{margin-top:8px}
+@media(min-width:681px){.hero.cover-hero{padding-top:12px;padding-bottom:20px}}
 @media(max-width:680px){.hero.cover-hero{gap:4px}.cover-introduction p{margin-bottom:8px}.cover-actions{margin-top:4px}}
