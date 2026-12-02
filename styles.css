@@ -118,8 +118,8 @@ footer .footer-brand img{display:block;width:100%;height:auto}
 
 /* Keep the balanced cover centered and reduce surrounding empty space. */
 .hero.cover-hero{min-height:0;gap:8px}
-.cover-artwork{width:min(66.4%,730px)}
-@media(max-width:680px){.cover-artwork{width:min(66.4%,292px)}}
+.cover-artwork{width:min(72.73185%,799.612px)}
+@media(max-width:680px){.cover-artwork{width:min(72.73185%,319.845px)}}
 
 /* Keep the introduction compact while giving its heading room on desktop. */
 .hero.cover-hero{gap:2px}
