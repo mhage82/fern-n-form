@@ -130,3 +130,7 @@ footer .footer-brand img{display:block;width:100%;height:auto}
 .cover-actions{margin-top:8px}
 @media(min-width:681px){.hero.cover-hero{padding-top:12px;padding-bottom:20px}}
 @media(max-width:680px){.hero.cover-hero{gap:4px}.cover-introduction p{margin-bottom:8px}.cover-actions{margin-top:4px}}
+
+/* Fill the opening viewport below the existing navigation. */
+.hero.cover-hero{min-height:calc(100vh - 108px);min-height:calc(100svh - 108px);align-content:center}
+@media(max-width:680px){.hero.cover-hero{min-height:calc(100vh - 157px);min-height:calc(100svh - 157px)}}
