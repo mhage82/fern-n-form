@@ -135,5 +135,5 @@ footer .footer-brand img{display:block;width:100%;height:auto}
 .hero.cover-hero{min-height:calc(100vh - 108px);min-height:calc(100svh - 108px);align-content:center}
 @media(max-width:680px){.hero.cover-hero{min-height:calc(100vh - 157px);min-height:calc(100svh - 157px)}}
 
-/* Move the desktop composition together, reducing the shift on short screens. */
-@media(min-width:681px){.cover-artwork,.cover-copy{position:relative;top:clamp(-80px,calc(304px - 50vh),0px)}}
+/* Keep the desktop artwork in place and lower the introduction as one group. */
+@media(min-width:681px){.cover-artwork,.cover-copy{position:relative;top:clamp(-80px,calc(304px - 50vh),0px)}.cover-copy{top:clamp(-35px,calc(349px - 50vh),45px)}}
