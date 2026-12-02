@@ -46,9 +46,9 @@ body{max-width:1920px;margin-inline:auto}
 
 .header-spacer{width:180px;height:76px;flex:none}@media(max-width:680px){.header-spacer{width:170px;height:71.67px}}
 
-/* Blend the cover's light background into the existing limestone. */
+/* Preserve the cover artwork's original colors. */
 .cover-hero{isolation:isolate}
-.cover-artwork{mix-blend-mode:darken}
+.cover-artwork{mix-blend-mode:normal}
 
 /* Use the original logo for the contact background and footer brand. */
 .closing .closing-word{position:absolute;right:4%;bottom:24px;width:min(36%,480px);height:auto;max-width:100%;opacity:.35;mix-blend-mode:screen;pointer-events:none}
@@ -108,3 +108,10 @@ footer .footer-brand img{display:block;width:100%;height:auto}
 
 /* Selected Works portfolio uses the existing palette and typography. */
 .portfolio-filters{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px}.portfolio-filters button{padding:6px 0;border:0;border-bottom:1px solid transparent;background:transparent;color:#394e60;font:inherit;font-size:14px;cursor:pointer}.portfolio-filters button[aria-pressed="true"]{border-bottom-color:#bd7b58}.portfolio-filters button:focus-visible,.portfolio-image-button:focus-visible,.portfolio-viewer button:focus-visible{outline:3px solid #bd7b58;outline-offset:3px}.portfolio-feature{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:30px;align-items:center;margin-top:30px;padding-top:22px;border-top:1px solid #bd7b58}.portfolio-feature[hidden],.portfolio-project[hidden]{display:none}.portfolio-image-button{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:4/3;padding:0;border:0;background:transparent;cursor:zoom-in}.portfolio-image-button img{width:100%;height:100%;object-fit:contain}.portfolio-feature-copy h3{font-family:var(--serif);font-size:25px;font-weight:400;color:#394e60;margin:0 0 12px}.portfolio-feature-copy>p:not(.portfolio-category):not(.portfolio-meta):not(.portfolio-credit),.portfolio-gallery .portfolio-project>p:not(.portfolio-category):not(.portfolio-meta):not(.portfolio-credit){color:#303438;font-size:16px;line-height:1.9;margin:0}.portfolio-feature-copy .portfolio-category,.portfolio-gallery .portfolio-category{margin:16px 0 8px;color:#78886b;font-size:12px;line-height:1.5;letter-spacing:.08em;text-transform:uppercase}.portfolio-feature-copy .portfolio-meta,.portfolio-gallery .portfolio-meta{margin:12px 0 0;color:#394e60;font-size:13px;line-height:1.5}.portfolio-feature-copy .portfolio-credit,.portfolio-gallery .portfolio-credit{margin:6px 0 0;color:#78886b;font-size:12px;line-height:1.5}.portfolio-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}.portfolio-gallery .portfolio-project h3{margin:0 0 8px}.portfolio-link{margin-top:36px}.portfolio-link a{border-bottom:1px solid #bd7b58;padding-bottom:5px;color:#394e60}.portfolio-viewer{width:min(96vw,1600px);max-width:96vw;max-height:94vh;padding:14px;border:0;background:#f1eadf;color:#394e60}.portfolio-viewer::backdrop{background:rgba(48,52,56,.85)}.portfolio-viewer-toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:8px}.portfolio-viewer-toolbar p{margin:0;font-size:14px}.portfolio-viewer-toolbar button{width:40px;height:40px;border:1px solid #78886b;background:transparent;color:#394e60;font:24px/1 Georgia,serif;cursor:pointer}.portfolio-viewer img{width:auto;max-width:100%;max-height:calc(94vh - 80px);height:auto;margin:auto;object-fit:contain}@media(max-width:900px){.portfolio-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:680px){.portfolio-feature{grid-template-columns:1fr;gap:12px}.portfolio-gallery{grid-template-columns:1fr}}
+
+/* Homepage cover alignment. */
+.hero.cover-hero{grid-template-columns:minmax(0,1fr);justify-items:center;gap:clamp(16px,2vw,28px)}
+.cover-copy{text-align:center}
+.cover-studio-title,.cover-introduction{text-align:center}
+.cover-actions{justify-content:center}
+@media(max-width:680px){.hero.cover-hero{gap:8px}}
